@@ -16,11 +16,15 @@ var mixedArr = ["Playwright", 10, true, null, {id: 1, name: "Alex"}];
 // }
 
 // Truy xuat mang
-const udemy = [20, 50, 30, 40];
+// const udemy = [20, 50, 30, 40];
 
-console.log(udemy[0]);
-console.log(udemy[1]);
-console.log(udemy[2]);
-console.log(udemy[3]);
+// console.log(udemy[0]);
+// console.log(udemy[1]);
+// console.log(udemy[2]);
+// console.log(udemy[3]);
 
 // Them phan tu vao mang
+const arr = [20, 50];
+arr.unshift(10);
+
+console.log(arr);
